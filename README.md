@@ -103,3 +103,22 @@ pytest tests/test_checkout.py
 
 - **Email:** `pallaviarrya6@gmail.com`  
 - **Password:** `Pallavi1234`
+
+** Important note **
+## CAPTCHA Observation
+
+During automation execution, CAPTCHA protection was triggered on the login flow in certain scenarios.
+
+Since CAPTCHA is intentionally designed to prevent automated bot access, fully unattended automation for login may not always be possible.
+
+### Workaround Implemented
+- Manual CAPTCHA verification during test execution
+- Automation resumes after successful CAPTCHA completion
+
+### Impact
+- Login flow may require manual intervention
+- Cart and checkout scenarios continue successfully after login
+- Guest checkout scenarios can also be automated without login if required
+
+### Notes
+This behavior is related to application security/bot protection and is not an automation framework issue.
